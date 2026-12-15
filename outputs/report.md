@@ -1,65 +1,65 @@
 # Where to open a coffee shop in New York City
 
-Data as of 2026-12-02. 3,237 coffee shops, 197 neighbourhoods, 428 subway stations.
+Data as of 2026-12-12. 3,226 coffee shops, 197 neighbourhoods, 428 subway stations.
 
 ## Recommendation
 
-### 1. Downtown Brooklyn-DUMBO-Boerum Hill (Brooklyn): 79/100
+### 1. Midtown South-Flatiron-Union Square (Manhattan): 79/100
 
-Downtown Brooklyn‑DUMBO‑Boerum Hill already draws a lot of foot traffic—about 2,064 weekday subway riders per coffee shop and over 111,000 subway entries across eight stations each weekday—so you’ll have a steady stream of potential customers, especially workers who are in the area from morning until about 8 pm. The neighborhood also has 800 storefronts with only 43 vacant, meaning there are still good locations available, and the median resident income of roughly $44,300 gives you a solid base of spending power. The café scene is growing, with 13 new coffee shops opening in the last two years and 98 % of existing shops earning an A grade, which signals strong demand and high quality expectations. The one thing to watch out for is the competition: there are already 53 coffee shops (16 chains and 37 independents), so you’ll need a clear concept or niche to stand out.
+Midtown South‑Flatiron‑Union Square already supports 108 coffee shops—about half are chains and half are independents—so the neighborhood clearly welcomes cafés, and each shop draws roughly 2,800 weekday subway riders, giving you a steady flow of potential customers. The area benefits from strong foot traffic (304,754 subway entries across nine stations each weekday), a solid median resident income of about $66 K, and a growing café scene with 30 new shops opened in the past two years. With 1,665 storefronts in the district and 101 currently vacant, you have a realistic chance of finding a suitable space. Just keep in mind that rents in this part of the city are among the highest, so budgeting for a premium lease is essential.
 
-### 2. Midtown South-Flatiron-Union Square (Manhattan): 79/100
+### 2. Midtown-Times Square (Manhattan): 79/100
 
-Midtown South‑Flatiron‑Union Square already supports a thriving café scene—there are 108 coffee shops nearby (about half are chains, half independent), and the area sees roughly 2,800 weekday subway riders per shop, giving you a steady flow of potential customers who work nearby and travel through the stations. The neighborhood’s median resident income of about $66 k and the overall score of 79/100 show strong spending power and good foot traffic, while 101 vacant storefronts mean you have options for a location without a long wait. One thing to keep an eye on is rent: the area’s “very high rents” are listed as a weakness, so be sure to budget carefully and negotiate the best possible lease terms.
+Midtown‑Times Square already supports 221 coffee shops—both chains and independents—so you’ll be joining a thriving café scene where 1,843 weekday subway riders walk by each shop on average, and the area sees 409,126 subway entries each weekday across just ten stations. With 2,744 storefronts (181 of them vacant) and a median resident income of about $65,900, there’s plenty of space and spending power for a new café, and the recent opening of 43 new coffee shops in the last two years shows the market is still growing. The area’s strong foot traffic and the fact that 97 % of local cafés earn an A health‑grade make it a solid spot for a first‑time owner. Just keep an eye on the very high rents, which are the biggest downside in this neighborhood.
 
-### 3. Upper East Side-Carnegie Hill (Manhattan): 79/100
+### 3. East Midtown-Turtle Bay (Manhattan): 79/100
 
-Upper East Side‑Carnegie Hill already has a strong café scene, with 43 coffee shops serving a steady flow of about 3,000 weekday subway riders per shop and a median resident income of roughly $72 k, giving you plenty of foot traffic and spending power. There are 1,381 storefronts in the area and only 48 are vacant, so finding a good location is realistic, and every existing café has an A health grade, which shows the market can support high‑quality operations. The neighborhood’s work‑day rhythm—busy mornings to early evenings—matches the typical café schedule, helping you capture the commuter and office crowd. Just keep an eye on the competition: 43 cafés (including 19 chains) and six new openings in the past two years mean you’ll need a clear concept to stand out.
+East Midtown‑Turtle Bay already supports a thriving café scene—there are 73 coffee shops serving the area, and each one draws about 2,260 weekday subway riders, giving you a steady flow of potential customers who are commuters and office workers arriving in the morning and leaving between 4 pm and 8 pm. The neighborhood’s median resident income of roughly $73,000 means locals have solid spending power, and with 84 of the 1,120 storefronts currently vacant you have a realistic chance of finding a suitable space. The area’s overall score of 79/100 highlights strong foot traffic and a growing café market, so your new shop can benefit from both commuter and neighborhood traffic. The main caution is the very high rent typical of Midtown Manhattan; be sure to budget carefully and negotiate lease terms that protect you during slower weekend periods.
 
-### 4. Midtown-Times Square (Manhattan): 79/100
+### 4. Downtown Brooklyn-DUMBO-Boerum Hill (Brooklyn): 79/100
 
-Midtown‑Times Square already supports 220 coffee shops—both big chains and independents—so you’ll be joining a thriving café community where 1,873 subway riders pass each shop every weekday, and the area sees 414,005 subway entries across just ten stations. With 2,744 storefronts and 181 of them vacant, there’s still space to set up, and the median resident income of about $65,900 means locals have solid spending power. The neighborhood scores 79 out of 100, especially for foot traffic and a growing café scene, so you’ll have plenty of customers during the busy work‑day hours. Just keep an eye on the very high rents, which are the main downside in this prime location.
+Downtown Brooklyn‑DUMBO‑Boerum Hill already has a solid coffee‑shop base (53 locations, most with A‑grade health scores) and a strong flow of potential customers—about 2,000 weekday subway riders pass each shop, and the area sees over 108,000 subway entries each weekday across eight stations. With 800 storefronts and only 43 vacant, you’ll have a decent selection of spaces, and the median resident income of roughly $44,000 gives you a community that can afford a daily cup. The neighborhood’s strengths—high foot traffic, available retail space, good spending power, and a growing café scene—make it a welcoming spot for a first‑time owner. Just keep an eye on the competition: 53 existing cafés (including 16 chains) and 13 new shops opened in the last two years mean you’ll need a clear concept and excellent service to stand out.
 
-### 5. Upper West Side-Lincoln Square (Manhattan): 78/100
+### 5. SoHo-Little Italy-Hudson Square (Manhattan): 78/100
 
-Upper West Side‑Lincoln Square already supports a thriving café scene, with 31 coffee shops (including well‑known chains like Starbucks, Joe Coffee and Dunkin) and 10 new cafés opened in the past two years, showing steady demand. The area gets a lot of foot traffic—about 93,000 subway entries each weekday across three stations, which translates to roughly 2,900 potential customers per coffee shop, and the median resident income of $65,844 gives you a solid spending base. With 574 storefronts and only 16 vacancies, you’ll have plenty of location options, and every existing coffee shop holds an A health grade, indicating a high standard that customers expect. One thing to watch is the weekday work‑day pattern: most customers arrive in the morning and leave by early evening, so you’ll need to focus on strong morning service and perhaps find ways to attract the quieter weekend crowd.
+SoHo‑Little Italy‑Hudson Square already hosts 90 coffee shops—most of them independent—yet the area still draws about 941 subway riders per shop each weekday, thanks to 85,599 daily subway entries across six nearby stations and a bustling work‑day crowd that spends from morning until early evening. With 1,652 storefronts (only 61 vacant) and a median resident income of roughly $79,000, there’s plenty of space and spending power to support another café, especially as the local café scene is growing and 93 % of existing shops earn an A grade. The neighborhood’s strong foot traffic, available storefronts, and high disposable income make it a welcoming spot for a first‑time owner. Just keep an eye on the very high rents, which are a noted downside in this competitive market.
 
 ## Competitor Analyst
 
-New York City is home to 3,237 coffee shops that hold a health permit, and about one‑third of those (34 %) are part of a chain, meaning roughly 1,103 locations belong to larger brands. The biggest chains operating in the city are Dunkin’ with 546 stores, Starbucks with 252, followed by smaller chains such as Blank Street Coffee (39), Gregory’s Coffee (18), Blue Bottle Coffee (18), 787 Coffee (17), Le Café Coffee (15) and Think Coffee (11). While Hell’s Kitchen in Manhattan is the most crowded area—only 271 weekday subway riders per coffee shop—Elmhurst in Queens is the most under‑served, with a staggering 5,096 weekday riders for each existing coffee shop.
+New York City has 3,226 coffee shops with health permits, and about one‑third of them (34 %) are part of a chain, leaving roughly two‑thirds as independent cafés. The biggest chains are Dunkin’ (546 locations), Starbucks (251), and Blank Street Coffee (39), with several smaller chains ranging from 11 to 18 shops each. The most under‑served busy spot is Elmhurst in Queens—where there are 5,033 weekday subway riders for every coffee shop—while the most crowded market is Hell’s Kitchen in Manhattan, with only 267 weekday riders per shop.
 
-- NYC has 3,237 coffee shops with a current health permit.
+- NYC has 3,226 coffee shops with a current health permit.
 - 34% of them are chain branches (1,103 shops).
-- Biggest chains: Dunkin (546), Starbucks (252), Blank Street Coffee (39), Gregory's Coffee (18), Blue Bottle Coffee (18), 787 Coffee (17), Le Cafe Coffee (15), Think Coffee (11).
-- Most under-served busy area: Elmhurst (Queens), with 5,096 weekday subway riders for every coffee shop.
-- Most crowded: Hell's Kitchen (Manhattan), only 271 weekday riders per coffee shop.
+- Biggest chains: Dunkin (546), Starbucks (251), Blank Street Coffee (39), Gregory's Coffee (18), Blue Bottle Coffee (18), 787 Coffee (17), Le Cafe Coffee (15), Think Coffee (11).
+- Most under-served busy area: Elmhurst (Queens), with 5,033 weekday subway riders for every coffee shop.
+- Most crowded: Hell's Kitchen (Manhattan), only 267 weekday riders per coffee shop.
 
 ## Trend Analyst
 
-In the past two years, 787 new coffee shops have opened in New York City, and the overwhelming majority—85%—are independent cafés rather than chain locations. The highest concentration of these openings is in Midtown‑Times Square, where 42 new shops have launched. Among chains, Dunkin leads with 48 new stores, followed by Starbucks with 16, and Luckin Coffee, Cotti Coffee, and Blank Street Coffee each adding seven locations.
+In the past two years, New York City saw 778 new coffee shops open, and the overwhelming majority—about 85%—are independent cafés rather than national chains. The hottest hotspot for these openings is Midtown‑Times Square in Manhattan, which alone welcomed 43 new locations. Among the chains that are expanding, Dunkin leads the pack with 47 new stores, followed by Starbucks with 15, and Luckin Coffee, Cotti Coffee, and Blank Street Coffee each adding seven locations.
 
-- 787 new coffee shops opened in the last 24 months.
+- 778 new coffee shops opened in the last 24 months.
 - 85% of new openings are independent cafés.
-- Most openings: Midtown-Times Square (Manhattan) with 42 new coffee shops.
-- Chains opening the most: Dunkin (48), Starbucks (16), Luckin Coffee (7), Cotti Coffee (7), Blank Street Coffee (7).
+- Most openings: Midtown-Times Square (Manhattan) with 43 new coffee shops.
+- Chains opening the most: Dunkin (47), Starbucks (15), Luckin Coffee (7), Cotti Coffee (7), Blank Street Coffee (7).
 
 ## Location Scout
 
-Midtown‑Times Square is the city’s busiest commercial zone, seeing 414,005 subway entries on an average weekday, which means a huge flow of potential customers for a coffee shop. At the same time, it also has the most empty storefronts—181 out of 2,744 units are vacant—so there are plenty of spaces available for a new business. This combination of high foot traffic and open retail space makes Midtown‑Times Square a promising spot to consider for your first coffee shop.
+Midtown‑Times Square sees the highest foot traffic in the city, with 409,126 subway entries on an average weekday, making it the busiest area for potential customers. At the same time, it also has the most empty storefronts—181 of the 2,744 spaces are vacant—so there are plenty of locations available. This combination of heavy pedestrian flow and abundant vacant units makes Midtown‑Times Square a promising spot to consider for a new coffee shop.
 
-- Busiest area: Midtown-Times Square with 414,005 subway entries on a typical weekday.
+- Busiest area: Midtown-Times Square with 409,126 subway entries on a typical weekday.
 - Most empty storefronts: Midtown-Times Square (181 vacant of 2,744).
 
 ## Operations Analyst
 
-Well‑run cafés are those that keep their health‑department scores at the top – about 95 % of all NYC coffee shops earn an A, and the rate is even higher for chains (98 %) than for independents (94 %). Trouble shows up when a shop is forced to close: only 4 % of cafés have ever been shut down, but when they are, two‑thirds of those closures (66 %) are linked to pest problems such as mice, roaches, flies or gaps that let pests in. The single biggest serious issue across the city is poor cleaning and sanitising of surfaces, which was cited at 1,855 coffee shops, so maintaining spotless, properly disinfected work areas is the key difference between a thriving café and one that ends up in trouble.
+Well‑run cafés tend to earn an A health grade—about 95 % of all NYC coffee shops achieve this, with chains even higher at 98 % and independents close behind at 94 %. When a shop is forced to close by the health department (4 % of all shops), the most frequent serious issue is inadequate cleaning and sanitising of surfaces, a problem identified in 1,851 locations. Among the 116 shops that were shut down, two‑thirds (66 %) were cited for pest‑related problems such as mice, roaches, flies or gaps that let pests in.
 
 - 95% of NYC coffee shops hold an A health grade.
 - Chains: 98% A grades; independents: 94%.
 - 4% of coffee shops were temporarily closed by the Health Department at least once in the last few years.
-- 66% of the 117 coffee shops closed by inspectors had a pest problem (mice, roaches, flies or gaps that let pests in) at that inspection.
-- Most common serious problem: surfaces not cleaned and sanitised properly (found at 1,855 coffee shops).
+- 66% of the 116 coffee shops closed by inspectors had a pest problem (mice, roaches, flies or gaps that let pests in) at that inspection.
+- Most common serious problem: surfaces not cleaned and sanitised properly (found at 1,851 coffee shops).
 
 ## Fact-check
 
-Checked 63 items: 59 verified against the database, 4 corrected.
+Checked 63 items: 63 verified against the database, no problems found.
